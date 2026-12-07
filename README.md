@@ -102,6 +102,7 @@ terraform destroy
 
 ## Notas
 
-- Solo **happy path**: sin DLQ, sin reintentos custom, sin validación de schema en el API.
+- Solo **happy path**: sin DLQ, sin reintentos custom, sin validación de schema en el API y sin límite de concurrencia en el consumidor (Lambda escala según la cola).
+- La cola usa un `visibility_timeout_seconds` de 60, seis veces el timeout de la Lambda (10 s), como recomienda la documentación de Lambda con SQS.
 - El `messageId` que devuelve el API confirma **aceptación en SQS**, no procesamiento de la notificación.
 - El runtime `nodejs24.x` requiere que la cuenta AWS esté en una región que ya lo soporte.
