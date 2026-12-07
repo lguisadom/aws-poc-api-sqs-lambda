@@ -2,6 +2,13 @@
 
 POC de arquitectura serverless **fire-and-forget** en AWS: API Gateway recibe peticiones, las encola en SQS y una Lambda las procesa de forma asíncrona.
 
+## Material relacionado
+
+- **Laboratorio paso a paso**: construye este proyecto archivo por archivo, con la explicación de cada decisión: [API + SQS + Lambda: ingesta de notificaciones con fire-and-forget](https://labs.luisguisado.cloud/labs/aws/serverless/api-sqs-lambda-fire-and-forget)
+- **Artículo con el concepto y los trade-offs**: [Cómo desacoplar una API en AWS con SQS y Lambda](https://blog.luisguisado.cloud/como-desacoplar-una-api-en-aws-con-sqs-y-lambda/)
+
+Este repositorio contiene el resultado final del laboratorio, listo para desplegar.
+
 ## Caso de negocio
 
 Sistema de ingesta de **notificaciones** (email / SMS / push). El cliente del API no espera a que la notificación se envíe — solo recibe confirmación de que la solicitud quedó encolada.

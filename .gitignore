@@ -17,6 +17,7 @@ terraform.rc
 lambda/dist/
 lambda/*.zip
 lambda/node_modules/
+terraform/build/
 
 # Editors / OS
 .vscode/
